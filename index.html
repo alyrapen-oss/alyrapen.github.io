@@ -11,28 +11,36 @@ body{margin:0;background:#111;color:#fff;font-family:Arial,sans-serif}
 header{padding:25px;text-align:center;border-bottom:1px solid #c6a45c}
 .logo{font-size:34px;color:#d6b66c;font-weight:bold;letter-spacing:4px}
 .hero{padding:90px 20px;text-align:center;background:linear-gradient(135deg,#111,#333)}
-h1{color:#d6b66c;font-size:38px}
-h2{color:#d6b66c}
+h1,h2{color:#d6b66c}
+h1{font-size:38px}
 p{line-height:1.8}
 .btn{display:inline-block;background:#c6a45c;color:#111;padding:15px 25px;text-decoration:none;border-radius:4px;font-weight:bold}
 section{padding:55px 20px;text-align:center}
 .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1000px;margin:auto}
 .service{background:#242424;padding:25px;border:1px solid #a88b50;border-radius:8px}
 .service h3{color:#d6b66c}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;max-width:1100px;margin:30px auto}
+.gallery img{width:100%;height:260px;object-fit:cover;border:2px solid #c6a45c;border-radius:8px}
 footer{text-align:center;padding:30px;background:#080808}
 </style>
 </head>
 <body>
-<header><div class="logo">ALYRA PEN</div><p>ALÜMİNYUM YAPI CEPHE GİYDİRME SİSTEMLERİ</p></header>
+<header>
+<div class="logo">ALYRA PEN</div>
+<p>ALÜMİNYUM YAPI CEPHE GİYDİRME SİSTEMLERİ</p>
+</header>
+
 <div class="hero">
 <h1>Yapılara Değer Katan Çözümler</h1>
 <p>Kalite, estetik ve güveni bir araya getiriyoruz.<br>2019'dan beri profesyonel çözümler.</p>
 <a class="btn" href="#iletisim">BİZE ULAŞIN</a>
 </div>
+
 <section>
 <h2>HAKKIMIZDA</h2>
 <p>ALYRA PEN olarak PVC ve alüminyum sistemlerinde kaliteli işçilik ve güvenilir hizmet sunuyoruz.</p>
 </section>
+
 <section>
 <h2>HİZMETLERİMİZ</h2>
 <div class="services">
@@ -44,11 +52,25 @@ footer{text-align:center;padding:30px;background:#080808}
 <div class="service"><h3>Cephe Giydirme</h3><p>Kompozit ve silikon cephe sistemleri.</p></div>
 </div>
 </section>
+
+<section id="projeler">
+<h2>YAPTIĞIMIZ İŞLER</h2>
+<p>Gerçek projelerimizden örnekler.</p>
+<div class="gallery">
+<img src="IMG-20250918-WA0016.jpg" alt="ALYRA PEN projesi 1">
+<img src="IMG-20260110-WA0009.jpg" alt="ALYRA PEN projesi 2">
+<img src="IMG-20261111-WA0041.jpg" alt="ALYRA PEN projesi 3">
+<img src="IMG_20261121_100017_659.jpg" alt="ALYRA PEN projesi 4">
+<img src="file_00000000a75082108e06b36f7bff6653.png" alt="ALYRA PEN projesi 5">
+</div>
+</section>
+
 <section id="iletisim">
 <h2>İLETİŞİM</h2>
 <p>Projeleriniz için bizimle iletişime geçin.</p>
 <a class="btn" href="https://wa.me/905349891549">WHATSAPP İLE ULAŞIN</a>
 </section>
+
 <footer>© 2026 ALYRA PEN | Tüm hakları saklıdır.</footer>
 </body>
 </html>
